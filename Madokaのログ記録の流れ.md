@@ -32,6 +32,10 @@ sub mes {
 ## PRIVMSG
 
 ```perl
+
+# madoka.pl L156
+$chl_header = '\#\&\+\!\%';
+
     if ($chanr =~ /^[$chl_header]/) {
       if (&list_exist($ls_mem{$chanr}, $from, "\+$from", "\@$from") &&
           &list_exist($chl, $chanr)) {
