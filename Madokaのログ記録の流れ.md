@@ -50,6 +50,8 @@ $chl_header = '\#\&\+\!\%';
 
 ## NOTICE
 
+判定条件がPRIVMSGと同じだから、区別できないかもしれない。
+
 ```perl
   if ($chanr =~ /^[\#\&\+\!]/) {
     if (&list_exist($ls_mem{$chanr}, $from, "\+$from", "\@$from")) {
