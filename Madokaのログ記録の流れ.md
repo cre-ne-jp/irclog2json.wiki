@@ -110,3 +110,9 @@ sub mes {
     &mes("$from -> $nick\n", 'ALL');
   }
 ```
+
+## Auto down
+
+```perl
+&mes("[!] auto down\n", 'ALL');
+```
